@@ -22,3 +22,4 @@ Keep practice exercises organized and track learning progress through version co
 ## Practice workflow
 
 Read the exercise requirements before making changes.
+Test each solution with representative inputs.
