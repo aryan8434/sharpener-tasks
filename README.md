@@ -1,0 +1,18 @@
+# Sharpener Tasks
+
+A repository for Sharpener coursework and coding practice.
+
+## Getting started
+
+Clone the repository:
+
+```bash
+git clone https://github.com/aryan8434/sharpener-tasks.git
+cd sharpener-tasks
+```
+
+Browse the task files to explore the exercises. Check each task for its specific setup requirements before running it.
+
+## Purpose
+
+Keep practice exercises organized and track learning progress through version control.
