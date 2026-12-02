@@ -4,7 +4,7 @@ A repository for Sharpener coursework and coding practice.
 
 ## Getting started
 
-Clone the repository:
+Make sure Git is installed before cloning the repository:
 
 ```bash
 git clone https://github.com/aryan8434/sharpener-tasks.git
