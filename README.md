@@ -13,7 +13,7 @@ cd sharpener-tasks
 
 ## Exploring the tasks
 
-After cloning, browse the task files to explore the exercises. Check each task for its specific setup requirements before running it.
+After cloning, browse the task files to explore the exercises. Check each task for its specific setup requirements before running it, including any required runtime or dependencies.
 
 ## Purpose
 
