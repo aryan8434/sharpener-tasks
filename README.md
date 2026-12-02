@@ -18,3 +18,7 @@ After cloning, browse the task files to explore the exercises. Check each task f
 ## Purpose
 
 Keep practice exercises organized and track learning progress through version control.
+
+## Practice workflow
+
+Read the exercise requirements before making changes.
