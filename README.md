@@ -11,7 +11,7 @@ git clone https://github.com/aryan8434/sharpener-tasks.git
 cd sharpener-tasks
 ```
 
-Browse the task files to explore the exercises. Check each task for its specific setup requirements before running it.
+After cloning, browse the task files to explore the exercises. Check each task for its specific setup requirements before running it.
 
 ## Purpose
 
