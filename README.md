@@ -24,3 +24,4 @@ Keep practice exercises organized and track learning progress through version co
 Read the exercise requirements before making changes.
 Test each solution with representative inputs.
 Check edge cases where applicable.
+Use descriptive commit messages to record completed work.
