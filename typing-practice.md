@@ -42,3 +42,4 @@ st
 ste
 stea
 stead
+steady
