@@ -50,3 +50,4 @@ steady eff
 s
 sm
 sma
+smal
