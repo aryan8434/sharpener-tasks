@@ -49,3 +49,4 @@ steady ef
 steady eff
 s
 sm
+sma
