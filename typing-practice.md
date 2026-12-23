@@ -52,3 +52,4 @@ sm
 sma
 smal
 small
+small 
