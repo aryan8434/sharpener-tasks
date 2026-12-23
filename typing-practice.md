@@ -54,3 +54,4 @@ smal
 small
 small 
 small s
+small st
