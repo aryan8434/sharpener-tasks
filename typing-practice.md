@@ -51,3 +51,4 @@ s
 sm
 sma
 smal
+small
