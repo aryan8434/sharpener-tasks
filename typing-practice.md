@@ -67,3 +67,4 @@ cons
 consi
 consis
 consist
+consiste
