@@ -82,3 +82,4 @@ cur
 curi
 curio
 curios
+curiosi
