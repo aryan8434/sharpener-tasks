@@ -84,3 +84,4 @@ curio
 curios
 curiosi
 curiosit
+curiosity
