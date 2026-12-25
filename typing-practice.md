@@ -87,3 +87,4 @@ curiosit
 curiosity
 curiosity 
 curiosity o
+curiosity op
