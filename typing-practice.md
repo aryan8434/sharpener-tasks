@@ -81,3 +81,4 @@ cu
 cur
 curi
 curio
+curios
