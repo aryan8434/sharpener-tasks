@@ -83,3 +83,4 @@ curi
 curio
 curios
 curiosi
+curiosit
