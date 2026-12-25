@@ -79,3 +79,4 @@ consistent pract
 c
 cu
 cur
+curi
