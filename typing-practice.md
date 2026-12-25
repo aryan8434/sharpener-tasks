@@ -80,3 +80,4 @@ c
 cu
 cur
 curi
+curio
