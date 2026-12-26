@@ -101,3 +101,4 @@ patience t
 patience tu
 patience tur
 patience turn
+patience turns
