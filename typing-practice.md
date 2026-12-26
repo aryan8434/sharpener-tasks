@@ -107,3 +107,4 @@ patience turns e
 patience turns ef
 patience turns eff
 patience turns effo
+patience turns effor
