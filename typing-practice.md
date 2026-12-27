@@ -112,3 +112,4 @@ l
 le
 lea
 lear
+learn
