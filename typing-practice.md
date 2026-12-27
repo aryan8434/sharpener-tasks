@@ -111,3 +111,4 @@ patience turns effor
 l
 le
 lea
+lear
