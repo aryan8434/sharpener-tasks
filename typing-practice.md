@@ -132,3 +132,4 @@ f
 fo
 foc
 focu
+focus
