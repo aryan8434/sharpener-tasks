@@ -163,3 +163,4 @@ d
 da
 dai
 dail
+daily
