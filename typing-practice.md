@@ -193,3 +193,4 @@ new ho
 new hor
 new hori
 new horiz
+new horizo
