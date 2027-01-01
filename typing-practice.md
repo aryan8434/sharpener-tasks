@@ -195,3 +195,4 @@ new hori
 new horiz
 new horizo
 new horizon
+new horizons
