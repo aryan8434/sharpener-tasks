@@ -208,3 +208,4 @@ clear th
 clear thi
 clear thin
 clear think
+clear thinki
