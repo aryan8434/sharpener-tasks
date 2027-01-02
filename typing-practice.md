@@ -210,3 +210,4 @@ clear thin
 clear think
 clear thinki
 clear thinkin
+clear thinking
