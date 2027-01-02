@@ -204,3 +204,4 @@ clea
 clear
 clear 
 clear t
+clear th
