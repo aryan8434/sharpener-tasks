@@ -207,3 +207,4 @@ clear t
 clear th
 clear thi
 clear thin
+clear think
