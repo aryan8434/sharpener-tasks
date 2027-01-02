@@ -201,3 +201,4 @@ c
 cl
 cle
 clea
+clear
