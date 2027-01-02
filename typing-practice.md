@@ -206,3 +206,4 @@ clear
 clear t
 clear th
 clear thi
+clear thin
