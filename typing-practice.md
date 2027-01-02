@@ -202,3 +202,4 @@ cl
 cle
 clea
 clear
+clear 
