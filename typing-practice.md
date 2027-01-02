@@ -211,3 +211,4 @@ clear think
 clear thinki
 clear thinkin
 clear thinking
+clear thinking 
